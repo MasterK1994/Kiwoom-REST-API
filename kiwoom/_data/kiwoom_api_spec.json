@@ -41901,6 +41901,577 @@
       "request_example": "{\n    \"date_tp\": \"2\",\n    \"thema_grp_cd\": \"100\",\n    \"stex_tp\": \"1\"\n}",
       "response_example": "{\n    \"flu_rt\": \"0.00\",\n    \"dt_prft_rt\": \"0.00\",\n    \"thema_comp_stk\": [\n        {\n            \"stk_cd\": \"005930\",\n            \"stk_nm\": \"삼성전자\",\n            \"cur_prc\": \"57800\",\n            \"flu_sig\": \"3\",\n            \"pred_pre\": \"0\",\n            \"flu_rt\": \"0.00\",\n            \"acc_trde_qty\": \"0\",\n            \"sel_bid\": \"0\",\n            \"sel_req\": \"0\",\n            \"buy_bid\": \"0\",\n            \"buy_req\": \"0\",\n            \"dt_prft_rt_n\": \"0.00\"\n        },\n        {\n            \"stk_cd\": \"005930\",\n            \"stk_nm\": \"삼성전자\",\n            \"cur_prc\": \"36700\",\n            \"flu_sig\": \"3\",\n            \"pred_pre\": \"0\",\n            \"flu_rt\": \"0.00\",\n            \"acc_trde_qty\": \"0\",\n            \"sel_bid\": \"0\",\n            \"sel_req\": \"0\",\n            \"buy_bid\": \"0\",\n            \"buy_req\": \"0\",\n            \"dt_prft_rt_n\": \"0.00\"\n        },\n        {\n            \"stk_cd\": \"005930\",\n            \"stk_nm\": \"삼성전자\",\n            \"cur_prc\": \"17380\",\n            \"flu_sig\": \"3\",\n            \"pred_pre\": \"0\",\n            \"flu_rt\": \"0.00\",\n            \"acc_trde_qty\": \"0\",\n            \"sel_bid\": \"0\",\n            \"sel_req\": \"0\",\n            \"buy_bid\": \"0\",\n            \"buy_req\": \"0\",\n            \"dt_prft_rt_n\": \"0.00\"\n        },\n        {\n            \"stk_cd\": \"005930\",\n            \"stk_nm\": \"삼성전자\",\n            \"cur_prc\": \"1410\",\n            \"flu_sig\": \"3\",\n            \"pred_pre\": \"0\",\n            \"flu_rt\": \"0.00\",\n            \"acc_trde_qty\": \"0\",\n            \"sel_bid\": \"0\",\n            \"sel_req\": \"0\",\n            \"buy_bid\": \"1410\",\n            \"buy_req\": \"1000\",\n            \"dt_prft_rt_n\": \"0.00\"\n        }\n    ],\n    \"return_code\": 0,\n    \"return_msg\": \"정상적으로 처리되었습니다\"\n}"
     },
+    "테마코드리스트(ka10106)": {
+      "meta": {
+        "◀ API 리스트 이동": "",
+        "키움 REST API": "",
+        "API 정보": "",
+        "메뉴 위치": "국내주식 > 테마 > 테마코드리스트(ka10106)",
+        "API 명": "테마코드리스트",
+        "API ID": "ka10106",
+        "기본정보": "",
+        "Method": "POST",
+        "운영 도메인": "https://api.kiwoom.com",
+        "모의투자 도메인": "https://mockapi.kiwoom.com",
+        "URL": "/api/dostk/thme",
+        "Format": "JSON",
+        "Content-Type": "application/json;charset=UTF-8",
+        "개요": "",
+        "전체 테마의 코드와 테마명 목록을 조회합니다.": "",
+        "※ 2026-11 키움 포털 명세에 추가된 TR입니다. API 명·한글 필드명은 포털 원문 확인 전 임시 표기입니다.": ""
+      },
+      "request": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "authorization",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "접근토큰",
+            "type": "String",
+            "required": "Y",
+            "length": "1000",
+            "description": "토큰 지정시 토큰타입(\"Bearer\") 붙혀서 호출 \n 예) Bearer Egicyx..."
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 cont-yn값 세팅"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 next-key값 세팅"
+          }
+        ],
+        "body": []
+      },
+      "response": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "다음 데이터가 있을시 Y값 전달"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "다음 데이터가 있을시 다음 키값 전달"
+          }
+        ],
+        "body": [
+          {
+            "element": "list",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "테마목록",
+            "type": "LIST",
+            "required": "N",
+            "length": "",
+            "description": ""
+          },
+          {
+            "element": "code",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "테마코드",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": ""
+          },
+          {
+            "element": "name",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "테마명",
+            "type": "String",
+            "required": "N",
+            "length": "40",
+            "description": ""
+          }
+        ]
+      },
+      "request_example": "{}",
+      "response_example": "{\n    \"list\": [\n        {\n            \"code\": \"100\",\n            \"name\": \"테마명\"\n        }\n    ],\n    \"return_code\": 0,\n    \"return_msg\": \"정상적으로 처리되었습니다\"\n}"
+    },
+    "테마구성종목코드리스트(ka10107)": {
+      "meta": {
+        "◀ API 리스트 이동": "",
+        "키움 REST API": "",
+        "API 정보": "",
+        "메뉴 위치": "국내주식 > 테마 > 테마구성종목코드리스트(ka10107)",
+        "API 명": "테마구성종목코드리스트",
+        "API ID": "ka10107",
+        "기본정보": "",
+        "Method": "POST",
+        "운영 도메인": "https://api.kiwoom.com",
+        "모의투자 도메인": "https://mockapi.kiwoom.com",
+        "URL": "/api/dostk/thme",
+        "Format": "JSON",
+        "Content-Type": "application/json;charset=UTF-8",
+        "개요": "",
+        "테마코드에 속한 구성종목 코드 목록을 조회합니다.": "",
+        "※ 2026-11 키움 포털 명세에 추가된 TR입니다. API 명·한글 필드명은 포털 원문 확인 전 임시 표기입니다.": ""
+      },
+      "request": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "authorization",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "접근토큰",
+            "type": "String",
+            "required": "Y",
+            "length": "1000",
+            "description": "토큰 지정시 토큰타입(\"Bearer\") 붙혀서 호출 \n 예) Bearer Egicyx..."
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 cont-yn값 세팅"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 next-key값 세팅"
+          }
+        ],
+        "body": [
+          {
+            "element": "code",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "테마코드",
+            "type": "String",
+            "required": "Y",
+            "length": "6",
+            "description": "ka10106 또는 ka90001로 조회한 테마코드"
+          }
+        ]
+      },
+      "response": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "다음 데이터가 있을시 Y값 전달"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "다음 데이터가 있을시 다음 키값 전달"
+          }
+        ],
+        "body": [
+          {
+            "element": "list",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "구성종목목록",
+            "type": "LIST",
+            "required": "N",
+            "length": "",
+            "description": ""
+          },
+          {
+            "element": "code",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "종목코드",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": ""
+          }
+        ]
+      },
+      "request_example": "{\n    \"code\": \"100\"\n}",
+      "response_example": "{\n    \"list\": [\n        {\n            \"code\": \"005930\"\n        }\n    ],\n    \"return_code\": 0,\n    \"return_msg\": \"정상적으로 처리되었습니다\"\n}"
+    },
+    "테마구성종목상세요청(ka06550)": {
+      "meta": {
+        "◀ API 리스트 이동": "",
+        "키움 REST API": "",
+        "API 정보": "",
+        "메뉴 위치": "국내주식 > 테마 > 테마구성종목상세요청(ka06550)",
+        "API 명": "테마구성종목상세요청",
+        "API ID": "ka06550",
+        "기본정보": "",
+        "Method": "POST",
+        "운영 도메인": "https://api.kiwoom.com",
+        "모의투자 도메인": "https://mockapi.kiwoom.com",
+        "URL": "/api/dostk/thme",
+        "Format": "JSON",
+        "Content-Type": "application/json;charset=UTF-8",
+        "개요": "",
+        "테마 구성 종목의 시세와 함께 시가총액·거래대금을 조회합니다.": "",
+        "※ 2026-11 키움 포털 명세에 추가된 TR입니다. API 명·한글 필드명은 포털 원문 확인 전 임시 표기입니다.": ""
+      },
+      "request": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "authorization",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "접근토큰",
+            "type": "String",
+            "required": "Y",
+            "length": "1000",
+            "description": "토큰 지정시 토큰타입(\"Bearer\") 붙혀서 호출 \n 예) Bearer Egicyx..."
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 cont-yn값 세팅"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "응답 Header의 연속조회여부값이 Y일 경우 다음데이터 요청시 응답 Header의 next-key값 세팅"
+          }
+        ],
+        "body": [
+          {
+            "element": "date_tp",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "날짜구분",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "1일 ~ 99일 날짜입력"
+          },
+          {
+            "element": "thema_grp_cd",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "테마그룹코드",
+            "type": "String",
+            "required": "Y",
+            "length": "6",
+            "description": "테마그룹코드 번호"
+          },
+          {
+            "element": "stex_tp",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "거래소구분",
+            "type": "String",
+            "required": "Y",
+            "length": "1",
+            "description": "1:KRX, 2:NXT 3.통합"
+          }
+        ]
+      },
+      "response": {
+        "header": [
+          {
+            "element": "api-id",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "TR명",
+            "type": "String",
+            "required": "Y",
+            "length": "10",
+            "description": "7자리 TR코드, ex) ka00001"
+          },
+          {
+            "element": "cont-yn",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회여부",
+            "type": "String",
+            "required": "N",
+            "length": "1",
+            "description": "다음 데이터가 있을시 Y값 전달"
+          },
+          {
+            "element": "next-key",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "연속조회키",
+            "type": "String",
+            "required": "N",
+            "length": "50",
+            "description": "다음 데이터가 있을시 다음 키값 전달"
+          }
+        ],
+        "body": [
+          {
+            "element": "flu_rt",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "등락률",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: %, 부호 포함 소수점 둘째 자리까지 포맷된 백분율"
+          },
+          {
+            "element": "dt_prft_rt",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "기간수익률",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: %, 부호 포함 소수점 둘째 자리까지 포맷된 백분율"
+          },
+          {
+            "element": "result_list",
+            "depth": 0,
+            "is_section": false,
+            "한글명": "테마구성종목",
+            "type": "LIST",
+            "required": "N",
+            "length": "",
+            "description": ""
+          },
+          {
+            "element": "stk_cd",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "종목코드",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": ""
+          },
+          {
+            "element": "stk_nm",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "종목명",
+            "type": "String",
+            "required": "N",
+            "length": "40",
+            "description": ""
+          },
+          {
+            "element": "cur_prc",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "현재가",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 원, 부호가 포함된 숫자"
+          },
+          {
+            "element": "flu_sig",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "등락기호",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "1: 상한가, 2:상승, 3:보합, 4:하한가, 5:하락"
+          },
+          {
+            "element": "pred_pre",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "전일대비",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 원, 부호가 포함된 숫자"
+          },
+          {
+            "element": "flu_rt",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "등락율",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: %, 부호 포함 소수점 둘째 자리까지 포맷된 백분율"
+          },
+          {
+            "element": "acc_trde_qty",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "누적거래량",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 1주"
+          },
+          {
+            "element": "trde_prica",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "거래대금",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": ""
+          },
+          {
+            "element": "mac",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "시가총액",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": ""
+          },
+          {
+            "element": "sel_bid",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "매도호가",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 원, 부호가 포함된 숫자"
+          },
+          {
+            "element": "sel_req",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "매도잔량",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 1주"
+          },
+          {
+            "element": "buy_bid",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "매수호가",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 원, 부호가 포함된 숫자"
+          },
+          {
+            "element": "buy_req",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "매수잔량",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: 1주"
+          },
+          {
+            "element": "dt_prft_rt_n",
+            "depth": 1,
+            "is_section": false,
+            "한글명": "기간수익률n",
+            "type": "String",
+            "required": "N",
+            "length": "20",
+            "description": "단위: %, 부호 포함 소수점 둘째 자리까지 포맷된 백분율"
+          }
+        ]
+      },
+      "request_example": "{\n    \"date_tp\": \"2\",\n    \"thema_grp_cd\": \"100\",\n    \"stex_tp\": \"1\"\n}",
+      "response_example": "{\n    \"flu_rt\": \"0.00\",\n    \"dt_prft_rt\": \"0.00\",\n    \"result_list\": [\n        {\n            \"stk_cd\": \"005930\",\n            \"stk_nm\": \"종목명\",\n            \"cur_prc\": \"0\",\n            \"acc_trde_qty\": \"0\",\n            \"trde_prica\": \"0\",\n            \"mac\": \"0\"\n        }\n    ],\n    \"return_code\": 0,\n    \"return_msg\": \"정상적으로 처리되었습니다\"\n}"
+    },
     "프로그램순매수상위50요청(ka90003)": {
       "meta": {
         "◀ API 리스트 이동": "",
