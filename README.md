@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/Kiwoom-Securities/Kiwoom-REST-API)](https://github.com/Kiwoom-Securities/Kiwoom-REST-API/releases)
 [![Kiwoom-Securities/Kiwoom-REST-API MCP server](https://glama.ai/mcp/servers/Kiwoom-Securities/Kiwoom-REST-API/badges/score.svg)](https://glama.ai/mcp/servers/Kiwoom-Securities/Kiwoom-REST-API)
 
-국내·미국 주식 337개 API를 Python, CLI, AI 에이전트(MCP)로 바로 쓰는 키움증권 공식 저장소입니다.
+국내·미국 주식 340개 API를 Python, CLI, AI 에이전트(MCP)로 바로 쓰는 키움증권 공식 저장소입니다.
 
 - macOS · Linux · Windows 모두 지원 (영웅문 설치 없이)
 - Apache 2.0: 개인·상업 프로젝트에 자유롭게 사용
@@ -30,7 +30,7 @@ Claude · Codex 등 AI  →  키움 MCP  →  kiwoomcli  →  키움 OpenAPI
 
 | 서버 | 앱키 | 하는 일 |
 | --- | --- | --- |
-| `kiwoom-spec-mcp` | 필요 없음 | 337개 API 스펙 검색, 실행 가능한 예제 코드 반환 |
+| `kiwoom-spec-mcp` | 필요 없음 | 340개 API 스펙 검색, 실행 가능한 예제 코드 반환 |
 | `kiwoom-exec-mcp` | 필요 | 시세·계좌 조회 실행, (허용 시) 주문 미리보기·전송 |
 
 ## 키움 OpenAPI가 다른 점
@@ -44,7 +44,7 @@ Claude · Codex 등 AI  →  키움 MCP  →  kiwoomcli  →  키움 OpenAPI
 4. **외부 코드를 내려받아 실행하지 않습니다**
    MCP는 설치된 공식 CLI만 실행합니다.
 5. **키 없이 바로 체험할 수 있습니다**
-   `kiwoom-spec-mcp`는 앱키 없이 337개 API 스펙 검색과 예제 코드를 제공합니다.
+   `kiwoom-spec-mcp`는 앱키 없이 340개 API 스펙 검색과 예제 코드를 제공합니다.
 
 ## 30초 만에 써보기
 
@@ -74,8 +74,8 @@ print(res.body["stk_nm"], res.body["cur_prc"])
 
 | 구성 | 내용 |
 | --- | --- |
-| [`kiwoom/`](kiwoom/) | OAuth·REST·WebSocket 런타임, 전체 337 API 스펙 |
-| [`examples/`](examples/) | 함수명 기반 Python 예제 362개 (국내주식 226 · 미국주식 134 · OAuth 2) |
+| [`kiwoom/`](kiwoom/) | OAuth·REST·WebSocket 런타임, 전체 340 API 스펙 |
+| [`examples/`](examples/) | 함수명 기반 Python 예제 365개 (국내주식 229 · 미국주식 134 · OAuth 2) |
 | [`mcp_spec/`](mcp_spec/), [`mcp_exec/`](mcp_exec/) | AI 에이전트용 MCP 서버 (스펙 검색 / 조회·주문) |
 | [`mcpb/`](mcpb/) | Claude Desktop용 사전 빌드 번들, CLI 클라이언트용 설치 스크립트 |
 | [`postman/`](postman/) | HTTP API 306개, 실전·모의 환경별 요청 612개 |
@@ -398,7 +398,7 @@ kiwoomcli auth --help
 
 ## 7단계: 샘플코드(examples) 실행
 
-`examples/` 폴더에는 전체 337 API를 대상으로 한 함수명 예제 362개가 있습니다. **5단계에서 CLI로 인증을 마쳤다면 `.env` 없이 그대로 실행됩니다.**
+`examples/` 폴더에는 전체 340 API를 대상으로 한 함수명 예제 365개가 있습니다. **5단계에서 CLI로 인증을 마쳤다면 `.env` 없이 그대로 실행됩니다.**
 
 먼저 이 프로젝트 폴더로 이동해 의존성을 설치합니다.
 
